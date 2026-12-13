@@ -4,10 +4,11 @@ How expensive is petrol in Greece compared with the rest of the EU, how much of 
 
 This project compares **Euro95 (unleaded petrol)** prices in Greece with the EU average from 2016 to 2025, and looks at affordability through minimum wages and price level indices.
 
-## Dashboards
+## Dashboards and presentation
 
 - **Tableau (interactive):** [EU Fuel Prices & Taxes – Petrol Super Euro95](https://public.tableau.com/app/profile/foteini.nikolaidou/viz/EUFuelPricesTaxes-PetrolSuperEuro95/Dashboard12)
 - **Power BI report (PDF):** [Fuel_Affordability_Analysis_Greece_vs_EU.pdf](Fuel_Affordability_Analysis_Greece_vs_EU.pdf)
+- **Presentation (PDF):** [Fuel_and_Affordability_Greece_vs_EU_Presentation.pdf](Fuel_and_Affordability_Greece_vs_EU_Presentation.pdf)
 
 ## Key findings (2016–2025 averages)
 
